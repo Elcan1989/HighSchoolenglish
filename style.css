@@ -176,9 +176,6 @@ button {
   border-color: var(--danger-border);
 }
 
-/* ==========================================
-   5. 單字卡片列表
-   ========================================== */
 .word-list {
   list-style: none;
   padding: 0;
